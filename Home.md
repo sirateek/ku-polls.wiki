@@ -1,7 +1,7 @@
 Welcome to KU Polls Wiki
 
 
-| Table of content  |
+| Table of contents  |
 |---------------------|
 | [1. Vision Statement](vision-statement) |
 | [2. Requirements](requirement)     |
