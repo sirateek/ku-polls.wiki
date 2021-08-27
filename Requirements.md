@@ -1,5 +1,3 @@
-# Requirements
-
 1. The application will display a list of available polls with a hyperlink to each of them. The polls that are not available should be hidden from the available polls list.
 2. After the user click on available poll items. They should be redirected to the polls submission page contained poll questions and a list of choices.
 3. Users can submit a choice on poll items.
