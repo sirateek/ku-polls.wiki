@@ -1,5 +1,6 @@
 ## Goal
-<!-- Write something -->
+1. Init the Django Project
+2.
 
 ## Features
 <!-- Write something -->
