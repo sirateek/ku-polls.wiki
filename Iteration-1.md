@@ -1,6 +1,7 @@
 ## Goal
-1. Initialize the Django Project
-2.
+A complete polls web app that consists of two parts
+1. Public Site that allows people to view the question and submit the answer.
+2. Admin Site that allows administrators to add, change, and delete polls.
 
 ## Features
 <!-- Write something -->
