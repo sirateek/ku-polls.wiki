@@ -1,5 +1,5 @@
 ## Goal
-1. Init the Django Project
+1. Initialize the Django Project
 2.
 
 ## Features
