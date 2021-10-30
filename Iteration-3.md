@@ -5,7 +5,7 @@ To add the User Authentication system and refine the voting system that counts t
 ## Features
 1. Users can now vote only 1 choice per question at a time (By refining the Choice Model and adding the Vote Model)
 2. Add User Authentication System (By using Django provided authentication system)
-3. Implement the logging system.
+3. The logging system.
 
 
 
